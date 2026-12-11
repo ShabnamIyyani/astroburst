@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "publications": [
   {
    "t": "Epeak-α Correlation in Time Resolved GRB Spectra: A Bottom-up Approach with Optically Thin Inverse Compton Scattering Model",
@@ -15,20 +15,6 @@
    "b": "2026ApJ..1010..198B"
   },
   {
-   "t": "Episode-wise spectropolarimetry of GRB 220107A: Testing the hypothesis of evolving radiation mechanisms",
-   "a": [
-    "Gupta, R.",
-    "Sonawane, R.",
-    "Iyyani, S.",
-    "et al."
-   ],
-   "y": "2026",
-   "j": "Astronomy and Astrophysics",
-   "v": "709",
-   "p": "A222",
-   "b": "2026A&A...709A.222G"
-  },
-  {
    "t": "From Empirical to Physical Model: Direct Fits of Optically Thin Inverse Compton Scattering to Prompt GRB Spectra",
    "a": [
     "Bordoloi, P.P.",
@@ -42,18 +28,18 @@
    "b": "2026ApJ..1003...58B"
   },
   {
-   "t": "Multivariate time series classification of Fermi-detected gamma-ray transients using convolutional-recurrent neural networks",
+   "t": "Episode-wise spectropolarimetry of GRB 220107A: Testing the hypothesis of evolving radiation mechanisms",
    "a": [
-    "Aryam John, A.",
-    "Govind Shete, K.",
+    "Gupta, R.",
+    "Sonawane, R.",
     "Iyyani, S.",
-    "Bej, S."
+    "et al."
    ],
    "y": "2026",
-   "j": "Machine Learning: Science and Technology",
-   "v": "7",
-   "p": "025046",
-   "b": "2026MLS&T...7b5046A"
+   "j": "Astronomy and Astrophysics",
+   "v": "709",
+   "p": "A222",
+   "b": "2026A&A...709A.222G"
   },
   {
    "t": "Fastest or Significant: A Systematic Framework for Validating Global Minimum Variability Timescale Measurements of Gamma-Ray Bursts",
